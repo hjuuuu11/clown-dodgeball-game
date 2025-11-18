@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>小丑躲避球</title>
+<style>
+  body { margin:0; overflow:hidden; }
+  canvas { display:block; }
+  video { display:none; } /* 隱藏 Mediapipe video，不擋點擊 */
+</style>
+</head>
+<body>
+
+<canvas id="gameCanvas"></canvas>
+<video id="video"></video>
+
+<!-- Mediapipe 引入 -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<!-- 遊戲邏輯 -->
+<script src="main.js"></script>
+
+</body>
+</html>

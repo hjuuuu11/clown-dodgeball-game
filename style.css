@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'Noto Sans TC';
+    src: url('Noto_Sans_TC/NotoSansTC-VariableFont_wght.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Noto Sans TC', sans-serif;
+    background-color: #000033;
+}
+
+#gameCanvas {
+    display: block;
+    margin: 0 auto;
+    background-color: #000033;
+}
+
+#startBtn {
+    position: absolute;
+    left: 50%;
+    top: 80%;
+    transform: translate(-50%, -50%);
+    padding: 15px 40px;
+    font-size: 28px;
+    font-family: 'Noto Sans TC', sans-serif;
+    background-color: #F0F0F0;
+    border: 3px solid #B4B4B4;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#startBtn:hover {
+    background-color: #DDD;
+}
